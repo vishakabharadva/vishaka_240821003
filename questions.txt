@@ -1,0 +1,3 @@
+1) create a repository with name and enrollment no. and store your files with command prompt
+2) perform changes and commited project with branches
+3) perform clone repository and store your files with copy(in local storage)
